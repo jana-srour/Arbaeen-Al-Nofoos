@@ -150,12 +150,24 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-6 pb-24" dir={direction}>
       
       {/* 0. SPIRITUAL HEADER BANNER: أربعين النفوس */}
-      <div className="relative overflow-hidden rounded-3xl border border-emerald-500/25 bg-gradient-to-b from-[#131b1f] via-[#161B22] to-[#0D1117] p-5 sm:p-7 shadow-2xl backdrop-blur-xl text-center">
+      <div className="relative overflow-hidden rounded-3xl border border-amber-500/30 bg-gradient-to-b from-[#151c24] via-[#161B22] to-[#0D1117] p-5 sm:p-7 shadow-2xl backdrop-blur-xl text-center">
         {/* Subtle ambient glow lights */}
-        <div className="absolute top-0 right-1/4 -mt-10 h-32 w-32 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-1/4 -mb-10 h-32 w-32 rounded-full bg-amber-500/10 blur-3xl pointer-events-none" />
+        <div className="absolute top-0 right-1/4 -mt-10 h-32 w-32 rounded-full bg-amber-500/15 blur-3xl pointer-events-none" />
+        <div className="absolute bottom-0 left-1/4 -mb-10 h-32 w-32 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none" />
 
-        <div className="relative z-10 flex flex-col items-center justify-center space-y-2 sm:space-y-2.5">
+        <div className="relative z-10 flex flex-col items-center justify-center space-y-3">
+          {/* App Icon Emblem */}
+          <div className="relative group">
+            <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-amber-500 to-emerald-500 opacity-30 blur-lg transition duration-500 group-hover:opacity-60" />
+            <div className="relative h-20 w-20 sm:h-24 sm:w-24 rounded-2xl overflow-hidden border-2 border-amber-400/50 shadow-[0_0_30px_rgba(245,158,11,0.25)] bg-[#0D1117]">
+              <img 
+                src="/assets/aistudio/arbaeen_al_nofoos_icon_9cd76c42.jpeg" 
+                alt="أربعين النفوس" 
+                className="h-full w-full object-cover"
+              />
+            </div>
+          </div>
+
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-0.5 text-[11px] font-semibold text-emerald-300 font-cairo">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
             <span>منهاج السلوك وتزكية النفس</span>
@@ -165,7 +177,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             أربعين النفوس
           </h1>
 
-          <div className="pt-1 space-y-1">
+          <div className="pt-0.5 space-y-1">
             <p className="font-amiri text-lg sm:text-2xl text-amber-300 font-bold leading-relaxed">
               «لستَ أنتَ ما تظنّ أنّك أنت»
             </p>

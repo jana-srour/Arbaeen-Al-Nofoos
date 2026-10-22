@@ -81,9 +81,13 @@ export const Navbar: React.FC<NavbarProps> = ({
           onClick={() => setCurrentView('dashboard')}
           className="flex cursor-pointer items-center gap-2.5 sm:gap-3 group select-none min-w-0"
         >
-          <div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-500/20 via-emerald-950/40 to-amber-500/20 border border-emerald-500/30 shadow-[0_0_20px_rgba(16,185,129,0.15)] transition-transform group-hover:scale-105">
-            <span className="font-amiri text-xl font-bold text-amber-300">٤٠</span>
-            <div className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-amber-400" />
+          <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl overflow-hidden border border-amber-500/40 shadow-[0_0_20px_rgba(245,158,11,0.25)] transition-transform group-hover:scale-105 bg-[#0D1117]">
+            <img 
+              src="/assets/aistudio/arbaeen_al_nofoos_icon_9cd76c42.jpeg" 
+              alt="أربعين النفوس" 
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-amber-400 ring-2 ring-[#0D1117] animate-pulse" />
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-1.5 sm:gap-2">

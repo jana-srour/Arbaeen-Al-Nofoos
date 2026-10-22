@@ -1202,16 +1202,25 @@ export const SettingsView: React.FC<SettingsViewProps> = () => {
         </div>
 
         <div className="space-y-3 font-cairo">
-          <div className="p-4 rounded-2xl border border-white/[0.06] bg-[#0D1117] space-y-2.5">
-            <div className="flex items-start justify-between">
-              <div>
-                <h4 className="text-base font-bold text-white font-amiri">أربعين النفوس</h4>
-                <p className="text-xs text-amber-300 font-amiri font-bold">«لستَ أنتَ ما تظنّ أنّك أنت»</p>
-                <p className="text-[11px] text-emerald-400 font-amiri font-semibold">فَابْدَأْ بالسَّفَر</p>
+          <div className="p-4 rounded-2xl border border-white/[0.06] bg-[#0D1117] space-y-3">
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3.5">
+                <div className="h-14 w-14 rounded-2xl overflow-hidden border-2 border-amber-500/40 shadow-lg shadow-amber-950/30 bg-[#0D1117] shrink-0">
+                  <img 
+                    src="/assets/aistudio/arbaeen_al_nofoos_icon_9cd76c42.jpeg" 
+                    alt="أربعين النفوس" 
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div>
+                  <h4 className="text-base font-bold text-white font-amiri">أربعين النفوس</h4>
+                  <p className="text-xs text-amber-300 font-amiri font-bold">«لستَ أنتَ ما تظنّ أنّك أنت»</p>
+                  <p className="text-[11px] text-emerald-400 font-amiri font-semibold">فَابْدَأْ بالسَّفَر</p>
+                </div>
               </div>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-white/[0.05] text-slate-300 border border-white/[0.1] shrink-0">الإصدار 2.5</span>
             </div>
-            <p className="text-xs text-slate-300 leading-relaxed pt-1 border-t border-white/[0.04]">
+            <p className="text-xs text-slate-300 leading-relaxed pt-2 border-t border-white/[0.04]">
               {language === 'ar'
                 ? 'منصة روحية متكاملة لمتابعة الأربعينيات التزكية والمحاسبة واليقظة القلبية (المشارطة، المراقبة، المحاسبة، والمعاتبة)، مصممة لتهذيب النفس وتزكية القلوب.'
                 : 'A comprehensive spiritual platform for tracking 40-day purification journeys, heart vigilance, and self-accounting.'}

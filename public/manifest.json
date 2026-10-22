@@ -1,0 +1,17 @@
+{
+  "short_name": "أربعين النفوس",
+  "name": "Forty - أربعين النفوس (الأربعينية)",
+  "description": "أربعين النفوس: «لستَ أنتَ ما تظنّ أنّك أنت — فَابْدَأْ بالسَّفَر». تطبيق إيماني لتهذيب النفس وتزكيتها: المشارطة والمراقبة والمحاسبة والمعاتبة.",
+  "icons": [
+    {
+      "src": "/assets/aistudio/arbaeen_al_nofoos_icon_9cd76c42.jpeg",
+      "sizes": "192x192 512x512 1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0D1117",
+  "background_color": "#0D1117"
+}
