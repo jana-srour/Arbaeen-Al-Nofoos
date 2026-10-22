@@ -1,0 +1,6 @@
+{
+  "name": "Forty - 40-Day Soul Purification",
+  "description": "أربعين النفوس: لستَ أنتَ ما تظنّ أنّك أنت — فَابْدَأْ بالسَّفَر. Premium Islamic self-purification and 40-day spiritual habit tracking based on Musharata, Muraqaba, Muhasaba, and Mu'aqaba.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
